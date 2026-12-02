@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>EXjobs — Jobs time erased</title>
+<meta name="description" content="Jobs are just like exes… Some are forgotten, some are missed, and some are better left in the past. Obituaries, games and stories from the student project @ex_jobs_.">
+<meta property="og:title" content="EXjobs — Uncovering the jobs time erased">
+<meta property="og:description" content="Jobs are just like exes… Some are forgotten, some are missed, and some are better left in the past.">
+<meta property="og:image" content="images/knocker.jpg">
+<meta name="theme-color" content="#16130F">
+<link rel="icon" href="images/logo.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Newsreader:ital,opsz,wght@0,6..72,300..700;1,6..72,300..700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>try{var t=localStorage.getItem('exjobs-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="progress" id="progress" aria-hidden="true"></div>
+
+<header class="bar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="EXjobs, back to top"><img src="images/logo.jpg" alt="">EX<em>—</em>jobs</a>
+    <nav class="nav" aria-label="Sections" id="nav">
+      <a href="#archive">Archive</a><a href="#timeline">Timeline</a><a href="#behind">Behind the curtain</a><a href="#play">Play</a><a href="#now">Now</a><a href="#letters">Breakups</a><a href="#next">Next</a><a href="#feed">Feed</a><a href="#webinar">Webinar</a><a href="#about">About</a>
+    </nav>
+    <div class="tools">
+      <button class="icon" id="theme" type="button" aria-label="Switch to night edition" title="Night edition">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+      </button>
+      <button class="icon menu" id="menu" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+      </button>
+    </div>
+  </div>
+  <nav class="mnav" id="mnav" aria-label="Menu" hidden>
+    <a href="#archive">I. The Archive</a><a href="#timeline">Timeline</a><a href="#behind">II. Behind the curtain</a><a href="#play">Play: Guess the Ex &amp; Ex-o-meter</a><a href="#now">III. Now</a><a href="#letters">Breakup letters</a><a href="#next">IV. Next</a><a href="#street">V. Street talk</a><a href="#feed">The feed</a><a href="#webinar">Webinar &amp; stories</a><a href="#about">About us</a>
+  </nav>
+</header>
+
+<main id="main">
+<span id="top"></span>
+<!-- MASTHEAD -->
+<header class="wrap mast">
+  <div class="row">
+    <img class="logo" src="images/logo.jpg" alt="EXjobs logo: a ghost carrying a briefcase">
+    <h1>EX<em>—</em>jobs</h1>
+  </div>
+  <div class="dateline mono">
+    <span>Vol. I — Issue No. 18</span>
+    <i>Uncovering the jobs time erased.</i>
+    <span id="today">Ex · Now · Next</span>
+  </div>
+</header>
+
+<!-- FRONT PAGE -->
+<section class="wrap front">
+  <div class="col rv">
+    <p class="kicker">Front page</p>
+    <h2>Jobs are just like <em>exes.</em></h2>
+    <p class="big">Some are <strong>forgotten</strong>, some are <strong>missed</strong>, and some are <strong>better left in the past.</strong></p>
+    <p class="lede" style="max-width:560px">EXjobs is a student-run chronicle of the work the world stopped needing — the people who woke whole towns, cried the news in the street and carried every phone call by hand — and of the jobs that might be next.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn solid" href="#archive">Read the obituaries</a>
+      <a class="btn" href="#exometer">Is my job next?</a>
+    </div>
+    <div class="stats">
+      <div><b data-count="18">18</b><span class="mono">Stories published</span></div>
+      <div><b data-count="16">16</b><span class="mono">Obituaries filed</span></div>
+      <div><b style="font-style:italic;color:var(--red)">3</b><span class="mono">Tenses: ex, now, next</span></div>
+    </div>
+  </div>
+  <figure class="fig rv">
+    <button class="ph" type="button" data-lb="knocker" aria-label="Enlarge: Crazy old jobs that no longer exist"><img src="images/knocker.jpg" alt="Archive photo of a knocker-upper shooting peas at a window, captioned crazy old jobs that no longer exist"></button>
+    <figcaption><span><strong>Fig. 1</strong> — The knocker-upper, paid to wake factory workers before dawn. From our post “Crazy old jobs that no longer exist.”</span><span class="mono" style="white-space:nowrap">p. 01</span></figcaption>
+  </figure>
+</section>
+
+<div class="ticker" aria-hidden="true"><div class="tick" id="tick"></div></div>
+
+<!-- I. ARCHIVE -->
+<section id="archive" class="wrap sec">
+  <div class="sechead">
+    <div><p class="kicker">Section I — Ex</p><h2 class="h2">The Archive</h2></div>
+    <p class="lede">Obituaries for professions that once kept the world running. Search them, filter by how we feel about them, open one to read it in full.</p>
+  </div>
+  <div class="atools">
+    <label class="search">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+      <span class="hp">Search obituaries</span>
+      <input id="q" type="search" placeholder="Search a job, a cause of death…" autocomplete="off">
+    </label>
+    <label><span class="hp">Sort</span>
+      <select id="sort" class="sel">
+        <option value="no">Filing order</option>
+        <option value="old">Oldest goodbye first</option>
+        <option value="new">Most recent goodbye</option>
+        <option value="az">A → Z</option>
+      </select>
+    </label>
+  </div>
+  <div id="filters" role="group" aria-label="Filter by feeling" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+  <p class="count mono" id="count" aria-live="polite"></p>
+  <div class="obits" id="obits"></div>
+  <div class="empty" id="empty" hidden>No ex by that name. <button class="link" type="button" id="clearq" style="border:0;background:none;cursor:pointer">Clear the search</button></div>
+
+  <div class="sechead" style="margin-top:72px;border-bottom-width:1px">
+    <h3 class="h3" style="font-style:italic;font-weight:500">Clippings from the feed</h3>
+    <span class="mono">Tap a page to enlarge it</span>
+  </div>
+  <div class="figs" style="margin-top:28px">
+    <figure class="fig rv"><button class="ph" type="button" data-lb="nolonger" aria-label="Enlarge: Jobs that no longer exist"><img loading="lazy" src="images/nolonger.jpg" alt="Our post: Jobs that no longer exist — town criers, video rental, telephone operators"></button><figcaption><span><strong>Fig. 2</strong> — Town criers, video rental and telephone operators.</span></figcaption></figure>
+    <figure class="fig rv"><button class="ph" type="button" data-lb="before" aria-label="Enlarge: Once upon a time, before"><img loading="lazy" src="images/before.jpg" alt="Our post: Once upon a time, before messaging apps, we had postal workers, letter writers and telegraph operators"></button><figcaption><span><strong>Fig. 3</strong> — Before the apps: postal workers, letter writers, telegraph operators.</span></figcaption></figure>
+    <figure class="fig rv"><button class="ph" type="button" data-lb="history" aria-label="Enlarge: Jobs that no longer exist throughout history"><img loading="lazy" src="images/history.jpg" alt="Our post: Jobs that no longer exist today throughout history, over a painting of a young woman with a basket"></button><figcaption><span><strong>Fig. 4</strong> — Jobs that no longer exist today, throughout history.</span></figcaption></figure>
+  </div>
+
+  <div class="aside rv">
+    <button class="fig ph" type="button" data-lb="strange" aria-label="Enlarge: Strange jobs around the world" style="border:1px solid var(--ink);padding:0;background:none;cursor:zoom-in;overflow:hidden"><img loading="lazy" src="images/strange.jpg" alt="Our post: Strange jobs around the world — bed warmer, snake milker, scuba-diving pizza delivery driver, ostrich babysitter" style="width:100%;aspect-ratio:4/5;object-fit:cover"></button>
+    <div>
+      <p class="kicker">Meanwhile, still hiring</p>
+      <h3 class="h3" style="margin-top:10px">Strange jobs around the world.</h3>
+      <p class="lede" style="margin:16px 0 24px">Not every odd job is an ex. Some unusual careers are very much alive.</p>
+      <dl class="dl">
+        <div><dt>Bed warmer</dt><dd>Traditional hotels in the UK</dd></div>
+        <div><dt>Snake milker</dt><dd>Laboratories in South Asia</dd></div>
+        <div><dt>Scuba-diving pizza driver</dt><dd>Underwater hotels, Florida</dd></div>
+        <div><dt>Ostrich babysitter</dt><dd>Commercial farms in South Africa</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE -->
+<section id="timeline" class="tl sec">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="kicker">Timeline</p><h2 class="h2">A few centuries of goodbyes.</h2></div>
+      <div style="display:flex;flex-direction:column;gap:12px;align-items:flex-start">
+        <p class="lede">Roughly when each job faded from everyday life. Dates are approximate — exes rarely leave on a single day.</p>
+        <div class="tlnav"><button class="icon" type="button" id="tlprev" aria-label="Earlier">←</button><button class="icon" type="button" id="tlnext" aria-label="Later">→</button></div>
+      </div>
+    </div>
+    <div class="tlrail" id="tl" tabindex="0" aria-label="Timeline, scroll sideways"></div>
+  </div>
+</section>
+
+<!-- II. BEHIND THE CURTAIN -->
+<section id="behind" class="band-dark sec">
+  <div class="wrap">
+    <div class="sechead" style="border-color:var(--ondark)">
+      <div><p class="kicker">Section II — A series in three parts</p><h2 class="h2" style="max-width:860px">The people behind our entertainment.</h2></div>
+      <p class="lede">Before Netflix, movies and streaming… there were real people making it all happen.</p>
+    </div>
+    <div class="series">
+      <article class="rv"><button class="ph fig" type="button" data-lb="projectionist" aria-label="Enlarge: The cinema projectionist" style="padding:0;background:none;border:0;cursor:zoom-in;overflow:hidden"><img loading="lazy" src="images/projectionist.jpg" alt="Our post: The cinema projectionist" style="width:100%;aspect-ratio:4/5;object-fit:cover"></button>
+        <div class="t"><span>i.</span><h3>The Cinema Projectionist</h3></div>
+        <p>Before digital screens, someone had to run the projectors and make sure the film played right — the person behind the scenes of every film.</p></article>
+      <article class="rv"><button class="ph fig" type="button" data-lb="ballet" aria-label="Enlarge: Ballet dancers" style="padding:0;background:none;border:0;cursor:zoom-in;overflow:hidden"><img loading="lazy" src="images/ballet.jpg" alt="Our post: Ballet dancers" style="width:100%;aspect-ratio:4/5;object-fit:cover"></button>
+        <div class="t"><span>ii.</span><h3>The Ballet Dancers</h3></div>
+        <p>Stars of royal courts and grand theatres, after years of practice and discipline — they turned dance into a respected art.</p></article>
+      <article class="rv"><button class="ph fig" type="button" data-lb="puppeteer" aria-label="Enlarge: The puppeteer" style="padding:0;background:none;border:0;cursor:zoom-in;overflow:hidden"><img loading="lazy" src="images/puppeteer.jpg" alt="Our post: The puppeteer" style="width:100%;aspect-ratio:4/5;object-fit:cover"></button>
+        <div class="t"><span>iii.</span><h3>The Puppeteer</h3></div>
+        <p>Before cartoons and animated films, strings, rods and two hands brought characters to life — humour and imagination included.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- PLAY -->
+<section id="play" class="wrap sec">
+  <div class="sechead">
+    <div><p class="kicker">Puzzles page</p><h2 class="h2">Play with the exes.</h2></div>
+    <p class="lede">Two games: guess which job we're mourning from its obituary clues, then find out how your own job feels about you.</p>
+  </div>
+  <div class="play">
+    <div class="card rv" id="guess">
+      <div class="hd"><h3 class="h3" style="font-size:32px">Guess the Ex</h3><span class="mono" id="gscore">Score 0 / 0</span></div>
+      <div class="steps" id="gsteps" aria-hidden="true"></div>
+      <p class="mono" style="color:var(--red);margin:0 0 8px">Clue</p>
+      <p class="clue" id="gclue"></p>
+      <div class="opts" id="gopts"></div>
+      <p class="fb" id="gfb" aria-live="polite"></p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn solid sm" type="button" id="gnext" hidden>Next clue →</button><button class="btn sm" type="button" id="gshare" hidden>Copy my score</button><button class="btn sm" type="button" id="gagain" hidden>Play again</button></div>
+    </div>
+    <div class="card rv" id="exometer">
+      <div class="hd"><h3 class="h3" style="font-size:32px">The Ex-o-meter</h3><span class="mono" id="mstep">Question 1 / 6</span></div>
+      <div id="mq"></div>
+      <div id="mres" hidden>
+        <p class="mono" style="margin:0;color:var(--red)">Your result</p>
+        <h4 class="h3" id="mtitle" style="margin-top:8px"></h4>
+        <div class="meter" role="img" id="mmeter"><i id="mbar" style="width:0"></i></div>
+        <div class="scale mono"><span>Still together</span><span>It's complicated</span><span>It's AI</span></div>
+        <p id="mtext" style="margin:18px 0 0"></p>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><button class="btn solid sm" type="button" id="mredo">Take it again</button><a class="btn sm" href="#now">See jobs at risk</a></div>
+      </div>
+      <p class="fine">Just for fun — a conversation starter, not a forecast.</p>
+    </div>
+  </div>
+</section>
+
+<!-- III. NOW -->
+<section id="now" class="wrap sec" style="padding-top:0">
+  <div class="sechead">
+    <div><p class="kicker">Section III — Now</p><h2 class="h2">Is my dream job becoming an ex?</h2></div>
+    <p class="lede">The rise of AI and automation isn't just changing jobs — it's making some of them disappear for good. Search or pick one to open its file.</p>
+  </div>
+  <div class="now">
+    <div class="list rv">
+      <label class="q">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg>
+        <span class="hp">Search a job at risk</span>
+        <input id="rq" type="search" placeholder="Type your dream job…" autocomplete="off">
+      </label>
+      <div id="risks"></div>
+      <div id="rnone" class="sugg" hidden><span>Not on our watch list yet. </span><a class="link" href="#exometer">Try the Ex-o-meter →</a></div>
+      <div class="sugg" aria-label="People also ask">
+        <span class="mono" style="width:100%;color:var(--muted)">People also ask</span>
+        <a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#exometer">What career should I choose?</a>
+        <a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="#next">Jobs that AI can't replace</a>
+        <a class="chip" style="display:inline-flex;align-items:center;text-decoration:none" href="https://www.instagram.com/ex_jobs_/p/DgaCor6jITl/">Which jobs will disappear?</a>
+      </div>
+    </div>
+    <div class="file rv" aria-live="polite">
+      <div style="display:flex;justify-content:space-between;gap:12px" class="mono"><span>Case file</span><span style="color:var(--red)">Status: under review</span></div>
+      <h3 id="fname"></h3>
+      <dl>
+        <div><dt class="mono">The new ex in town</dt><dd id="fby" style="font-size:22px"></dd></div>
+        <div><dt class="mono">Why it's happening</dt><dd id="fwhy"></dd></div>
+        <div><dt class="mono">Where the skills go next</dt><dd id="fnext"></dd></div>
+      </dl>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:24px"><button class="btn sm" type="button" id="fletter">Write it a breakup letter</button></div>
+      <p class="note"><strong>The future of work is changing — and it's up to us to adapt.</strong> In the age of AI, the most valuable skill is the ability to learn.</p>
+    </div>
+  </div>
+  <div class="figs" style="margin-top:72px">
+    <figure class="fig rv"><button class="ph" type="button" data-lb="lost" aria-label="Enlarge: Jobs that might be lost forever"><img loading="lazy" src="images/lost.jpg" alt="Our post: Jobs that might be lost forever — which jobs are at risk, why, and what's next" style="object-position:top"></button><figcaption><span><strong>Fig. 5</strong> — Jobs that might be lost forever: the full briefing.</span></figcaption></figure>
+    <figure class="fig rv"><button class="ph" type="button" data-lb="ai" aria-label="Enlarge: Work smarter with AI"><img loading="lazy" src="images/ai.jpg" alt="Our post: Work smarter with AI — discover the main AI-related jobs"></button><figcaption><span><strong>Fig. 6</strong> — Work smarter with AI: the main AI-related jobs.</span></figcaption></figure>
+    <figure class="fig rv"><button class="ph" type="button" data-lb="dream" aria-label="Enlarge: Is my dream job becoming an ex?"><img loading="lazy" src="images/dream.jpg" alt="Our post: Is my dream job becoming an ex? Follow EXjobs and join our webinar"></button><figcaption><span><strong>Fig. 7</strong> — Is my dream job becoming an ex? <a href="#webinar">Join the webinar</a>.</span></figcaption></figure>
+  </div>
+</section>
+
+<!-- BREAKUP LETTERS -->
+<section id="letters" class="tl sec">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="kicker">Letters to the editor</p><h2 class="h2">Write a breakup letter to a job.</h2></div>
+      <p class="lede">Pick an ex — or a job that's on thin ice — choose your tone, and we'll draft the goodbye. Copy it, post it, tag us.</p>
+    </div>
+    <div class="gen">
+      <form id="lform" class="rv" onsubmit="return false">
+        <div class="field"><label for="ljob">Dear…</label><select id="ljob"></select></div>
+        <fieldset class="field"><legend>Tone</legend>
+          <div id="ltone" role="group" style="display:flex;flex-wrap:wrap;gap:8px"></div>
+        </fieldset>
+        <div class="field"><label for="lsign">Signed</label><input id="lsign" type="text" value="The World" maxlength="40"></div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap"><button class="btn solid" type="button" id="lcopy">Copy letter</button><button class="btn" type="button" id="lrand">Surprise me</button></div>
+      </form>
+      <div class="paper rv" id="letter" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- IV. NEXT -->
+<section id="next" class="band-red sec">
+  <div class="wrap">
+    <div class="nextgrid">
+      <div class="rv">
+        <p class="kicker">Section IV — Next</p>
+        <h2 class="h2" style="font-size:clamp(46px,6vw,90px);line-height:.95">Dear future, who will be the next ex?</h2>
+        <p style="margin:24px 0 0;font-size:21px;max-width:520px;color:var(--onred2)">Some jobs leave, some survive, others are just getting started… You have mail.</p>
+      </div>
+      <div class="env rv">
+        <div class="seal" aria-hidden="true">Ex</div>
+        <p class="mono" style="margin:0;color:#8C1D18">To: you · From: your future</p>
+        <p style="margin:18px 0 0;font-family:var(--serif);font-size:clamp(30px,3.2vw,42px);line-height:1.1">Could this job be your next EX?</p>
+        <div id="env-q" style="margin-top:28px;display:flex;flex-wrap:wrap;gap:12px"><button class="btn solid" type="button" data-env="yes">Accept</button><button class="btn" type="button" data-env="no">Decline?</button></div>
+        <p id="env-yes" hidden style="margin:26px 0 0;font-size:20px">Brave. Then make it a good breakup: learn what's replacing it before it replaces you.</p>
+        <p id="env-no" hidden style="margin:26px 0 0;font-size:20px">Declining is a skill. Stay curious, keep learning — the future rarely takes no for an answer.</p>
+        <button id="env-reset" hidden type="button" class="link" style="border:0;background:none;cursor:pointer;color:#8C1D18;text-decoration:underline">Reopen the letter</button>
+        <p style="margin:26px 0 0;font-family:var(--serif);font-style:italic;font-size:22px">— Your Future</p>
+      </div>
+    </div>
+    <div class="newjobs">
+      <div class="rv"><p class="mono" style="margin:0;color:var(--onred2)">Just getting started</p><h3>AI trainers</h3><p>Teaching machines what good work looks like — and checking their answers.</p></div>
+      <div class="rv"><p class="mono" style="margin:0;color:var(--onred2)">Just getting started</p><h3>Data analysts</h3><p>Turning the world's endless numbers into decisions people can act on.</p></div>
+      <div class="rv"><p class="mono" style="margin:0;color:var(--onred2)">Just getting started</p><h3>Robotics specialists</h3><p>Building, fixing and supervising the machines that took over the repetitive tasks.</p></div>
+    </div>
+    <div class="figs" style="margin-top:72px">
+      <figure class="fig rv"><button class="ph" type="button" data-lb="nextex" aria-label="Enlarge: Could this job be your next EX?"><img loading="lazy" src="images/nextex.jpg" alt="Our post: an open envelope asking Could this job be your next EX? signed Your Future, with a Decline button"></button><figcaption><span><strong style="color:var(--onred)">Fig. 8</strong> — The letter that started it all.</span></figcaption></figure>
+      <figure class="fig rv"><button class="ph" type="button" data-lb="dearfuture" aria-label="Enlarge: Dear future"><img loading="lazy" src="images/dearfuture.jpg" alt="Our post: a sticky note reading dear future, who will be the next ex? Some jobs leave, some survive, others are just getting started"></button><figcaption><span><strong style="color:var(--onred)">Fig. 9</strong> — Dear future, a note on the office wall.</span></figcaption></figure>
+      <figure class="fig rv"><button class="ph" type="button" data-lb="top5" aria-label="Enlarge: Top 5 jobs that might not exist in 10 years"><img loading="lazy" src="images/top5.jpg" alt="Our post: Top 5 jobs that might not exist in 10 years — swipe to see if your dream job is on the list"></button><figcaption><span><strong style="color:var(--onred)">Fig. 10</strong> — Top 5 jobs that might not exist in 10 years.</span></figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- V. STREET TALK -->
+<section id="street" class="wrap sec">
+  <div class="sechead">
+    <div><p class="kicker">Section V — Street talk</p><h2 class="h2">We took the mic to campus.</h2></div>
+    <p class="lede">Real students, unfiltered, on the jobs they'd miss and the ones they'd happily let go.</p>
+  </div>
+  <div class="reels">
+    <a class="reel rv" href="https://www.instagram.com/ex_jobs_/reel/DgIhLZHRbVd/"><div class="ph"><img loading="lazy" src="images/reel_micro.jpg" alt="Reel cover: students interviewed with a microphone on campus" style="object-position:top"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#EFE9DD"/><path d="M26 20l18 12-18 12z" fill="#8C1D18"/></svg></div><p class="kicker" style="margin-top:14px">Reel · Micro-trottoir</p><h3>MSB Edition</h3></a>
+    <a class="reel rv" href="https://www.instagram.com/ex_jobs_/reel/DgcOtHdRkBO/"><div class="ph"><img loading="lazy" src="images/reel_highlight.jpg" alt="Reel cover: two students talking on campus, labelled Highlight" style="object-position:50% 35%"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#EFE9DD"/><path d="M26 20l18 12-18 12z" fill="#8C1D18"/></svg></div><p class="kicker" style="margin-top:14px">Reel · Highlight</p><h3>A little preview of what's coming…</h3></a>
+    <a class="reel rv" href="https://www.instagram.com/ex_jobs_/reel/Df4IO6tsbCV/"><div class="ph"><img loading="lazy" src="images/reel_exnownext.jpg" alt="Reel cover: a startled face streaked with mud" style="object-position:50% 20%"><svg width="64" height="64" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="31" fill="#EFE9DD"/><path d="M26 20l18 12-18 12z" fill="#8C1D18"/></svg></div><p class="kicker" style="margin-top:14px">Reel · Ex Now Next</p><h3>Would you have imagined these jobs existed?</h3></a>
+  </div>
+</section>
+
+<!-- FEED -->
+<section id="feed" class="tl sec">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="kicker">The feed</p><h2 class="h2">Every post, in one place.</h2></div>
+      <p class="lede">The full @ex_jobs_ archive. Tap any post to enlarge it, then use the arrows to flip through.</p>
+    </div>
+    <div class="tabs" id="tabs" role="group" aria-label="Filter posts"></div>
+    <div class="feed" id="feedgrid"></div>
+  </div>
+</section>
+
+<!-- WEBINAR + STORIES -->
+<section id="webinar" class="wrap sec">
+  <div class="sechead">
+    <div><p class="kicker">Classifieds</p><h2 class="h2">Join the webinar. Tell us your story.</h2></div>
+    <p class="lede">Save a seat for our live session on the future of work, or send us a job you miss — the best stories may end up on the feed.</p>
+  </div>
+  <div class="forms">
+    <div class="card rv">
+      <div class="hd"><h3 class="h3" style="font-size:32px">The EXjobs webinar</h3><span class="mono" style="color:var(--red)">Live</span></div>
+      <p id="wwhen" style="margin:0;font-size:19px"></p>
+      <div class="cd" id="wcd" hidden aria-live="off"><div><b id="cdd">0</b><span class="mono">days</span></div><div><b id="cdh">0</b><span class="mono">hours</span></div><div><b id="cdm">0</b><span class="mono">min</span></div><div><b id="cds">0</b><span class="mono">sec</span></div></div>
+      <form name="webinar" id="wform" method="POST" data-netlify="true" netlify-honeypot="bot-field" style="margin-top:18px">
+        <input type="hidden" name="form-name" value="webinar">
+        <p class="hp"><label>Leave empty <input name="bot-field"></label></p>
+        <div class="field"><label for="wn">Name</label><input id="wn" name="name" required autocomplete="name"></div>
+        <div class="field"><label for="we">Email</label><input id="we" name="email" type="email" required autocomplete="email"></div>
+        <div class="field"><label for="wq">A question for the panel (optional)</label><input id="wq" name="question" maxlength="200"></div>
+        <button class="btn red" type="submit">Save my seat</button>
+        <div class="ok-msg" data-msg hidden></div>
+      </form>
+    </div>
+    <div class="card rv" id="stories">
+      <div class="hd"><h3 class="h3" style="font-size:32px">Tell us about an ex</h3><span class="mono">Open call</span></div>
+      <p style="margin:0 0 18px;color:var(--muted)">A job your grandparents did, one you lost, one you'd happily never see again.</p>
+      <form name="stories" id="sform" method="POST" data-netlify="true" netlify-honeypot="bot-field">
+        <input type="hidden" name="form-name" value="stories">
+        <p class="hp"><label>Leave empty <input name="bot-field"></label></p>
+        <div class="field"><label for="sj">The job</label><input id="sj" name="job" required placeholder="e.g. Switchboard operator"></div>
+        <fieldset class="field"><legend>How do you feel about it?</legend>
+          <div style="display:flex;flex-wrap:wrap;gap:8px">
+            <label class="chip" style="display:inline-flex;align-items:center;gap:8px"><input type="radio" name="feeling" value="Forgotten" required> Forgotten</label>
+            <label class="chip" style="display:inline-flex;align-items:center;gap:8px"><input type="radio" name="feeling" value="Missed"> Missed</label>
+            <label class="chip" style="display:inline-flex;align-items:center;gap:8px"><input type="radio" name="feeling" value="Better left in the past"> Better left in the past</label>
+          </div>
+        </fieldset>
+        <div class="field"><label for="ss">The story</label><textarea id="ss" name="story" required maxlength="1200"></textarea></div>
+        <div class="field"><label for="si">Your Instagram (optional, so we can tag you)</label><input id="si" name="instagram" placeholder="@"></div>
+        <button class="btn solid" type="submit">Send our way</button>
+        <div class="ok-msg" data-msg hidden></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="tl sec">
+  <div class="wrap">
+    <div class="sechead">
+      <div><p class="kicker">About the paper</p><h2 class="h2">Who's behind EXjobs.</h2></div>
+      <p class="lede">A student project at SMU — MSB, born on Instagram in November 2026.</p>
+    </div>
+    <div class="about">
+      <div class="rv">
+        <p style="margin:0;font-size:21px">We started EXjobs with one idea: <em>jobs are just like exes</em>. Some fade quietly, some leave a hole, and some we're glad are gone. Looking back at the work time erased is the best way we know to think clearly about the work that's coming.</p>
+        <div class="team" id="team"></div>
+      </div>
+      <div class="rv" id="faq">
+        <details open><summary>Are these jobs really gone?</summary><p>Mostly. A few survive in small or ceremonial forms — towns still crown town criers, and some cities still light gas lamps — but none of them is the everyday job it once was.</p></details>
+        <details><summary>Where do the facts come from?</summary><p>From our research for each post. Dates on this site are approximate; if you spot a mistake, tell us through the form above.</p></details>
+        <details><summary>Is the Ex-o-meter scientific?</summary><p>No — it's a playful way to think about which parts of a job are routine, digital or deeply human. Use it to start a conversation, not to make a career decision.</p></details>
+        <details><summary>Can I contribute?</summary><p>Yes. Send us a job you miss through “Tell us about an ex”, or DM us on Instagram @ex_jobs_.</p></details>
+        <details><summary>Why “Ex · Now · Next”?</summary><p>Ex is the work that's gone, Now is the work that's changing, and Next is the work that's just getting started.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="follow">
+  <div class="wrap">
+    <div style="display:flex;align-items:center;gap:18px">
+      <img loading="lazy" src="images/logo.jpg" alt="">
+      <div><div class="h3" style="font-size:clamp(28px,3vw,40px)">Could your job be next?</div><div class="mono" style="margin-top:6px;color:var(--muted)">#ExJobs · #ForgottenJobs · #FutureOfWork</div></div>
+    </div>
+    <div class="share">
+      <a class="btn solid" href="https://www.instagram.com/ex_jobs_/"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg>Follow @ex_jobs_</a>
+      <button class="btn" type="button" id="copylink">Copy link</button>
+      <a class="btn" id="wa" href="#">WhatsApp</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div><p class="word">EX<em>—</em>jobs</p><p style="margin:14px 0 0;font-style:italic">Ex. Now. Next. — some are better left in the past.</p></div>
+    <ul><li><a href="#archive">The Archive</a></li><li><a href="#timeline">Timeline</a></li><li><a href="#play">Guess the Ex</a></li><li><a href="#exometer">Ex-o-meter</a></li><li><a href="#letters">Breakup letters</a></li></ul>
+    <ul><li><a href="#feed">The feed</a></li><li><a href="#webinar">Webinar</a></li><li><a href="#stories">Send a story</a></li><li><a href="#about">About</a></li><li><a href="https://www.instagram.com/ex_jobs_/">Instagram ↗</a></li></ul>
+    <ul><li>A student project</li><li>SMU — MSB</li><li style="color:var(--muted)">© 2026 EXjobs</li></ul>
+  </div>
+</footer>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mtitle2">
+  <div class="mbox" id="mbox"></div>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+<button class="icon totop" id="totop" type="button" aria-label="Back to top" hidden>↑</button>
+
+<script src="app.js"></script>
+</body>
+</html>
