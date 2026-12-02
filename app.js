@@ -15,7 +15,8 @@ const CONFIG = {
     { name: 'Mariem Nasralli', photo: 'images/team_mariem.jpg' },
     { name: 'Slim Trabelsi', photo: 'images/team_slim.jpg' },
     { name: 'Hala Derouiche', photo: 'images/team_hala.jpg' },
-    { name: 'Yosr Ezaar', photo: 'images/team_yosr.jpg' }
+    { name: 'Yosr Ezaar', photo: 'images/team_yosr.jpg' },
+    { name: 'Baya Mnif', photo: 'images/team_baya.jpg' }
   ]};
 
 {
