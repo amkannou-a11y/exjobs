@@ -11,12 +11,12 @@ const CONFIG = {
   // Without it, on GitHub Pages the forms copy the message and open an Instagram DM to @ex_jobs_.
   formEndpoint: null,
   team: [
-    { name: '[Name]', role: '[Role]' },
-    { name: '[Name]', role: '[Role]' },
-    { name: '[Name]', role: '[Role]' },
-    { name: '[Name]', role: '[Role]' }
-  ]
-};
+    { name: 'Amine Kannou', photo: 'images/team_amine.jpg' },
+    { name: 'Mariem Nasralli', photo: 'images/team_mariem.jpg' },
+    { name: 'Slim Trabelsi', photo: 'images/team_slim.jpg' },
+    { name: 'Hala Derouiche', photo: 'images/team_hala.jpg' },
+    { name: 'Yosr Ezaar', photo: 'images/team_yosr.jpg' }
+  ]};
 
 {
 const $ = (s, r = document) => r.querySelector(s);
@@ -460,7 +460,7 @@ $$('form[data-netlify]').forEach((f) => f.addEventListener('submit', async (e) =
 }));
 
 /* ---------- TEAM ---------- */
-$('#team').innerHTML = CONFIG.team.map((m) => '<div><b>' + esc(m.name) + '</b><span class="mono" style="color:var(--muted)">' + esc(m.role) + '</span></div>').join('');
+$('#team').innerHTML = CONFIG.team.map((m) => '<figure>' + (m.photo ? '<img loading="lazy" src="' + esc(m.photo) + '" alt="Portrait of ' + esc(m.name) + '">' : '') + '<figcaption><b>' + esc(m.name) + '</b>' + (m.role ? '<span class="mono">' + esc(m.role) + '</span>' : '<span class="mono">EXjobs team</span>') + '</figcaption></figure>').join('');
 
 /* ---------- SHARE ---------- */
 $('#copylink').addEventListener('click', () => copy(location.href.split('#')[0], 'Link copied'));
